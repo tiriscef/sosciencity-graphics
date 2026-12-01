@@ -9,7 +9,7 @@ return {
             diffuse = {
                 width = 298,
                 height = 36,
-                shift = {0.500299, -1.06107},
+                shift = {0.500684, -1.060525},
                 line_length = 27,
                 lines_per_file = 5,
                 filenames = {
@@ -17,11 +17,11 @@ return {
                 }
             },
             lightmap = {
-                width = 354,
-                height = 70,
-                shift = {0.578424, -0.920445},
-                line_length = 23,
-                lines_per_file = 6,
+                width = 600,
+                height = 258,
+                shift = {0.563184, 0.533225},
+                line_length = 13,
+                lines_per_file = 10,
                 filenames = {
                     "__sosciencity-graphics__/graphics/entity/natural-sciences-faculty/natural-sciences-faculty-channel-lightmap.png"
                 }
@@ -29,7 +29,7 @@ return {
             glow = {
                 width = 356,
                 height = 148,
-                shift = {0.484674, -1.02982},
+                shift = {0.485059, -1.01365},
                 line_length = 23,
                 lines_per_file = 6,
                 filenames = {
@@ -607,31 +607,31 @@ return {
             diffuse = {
                 width = 684,
                 height = 650,
-                shift = {0.125299, -0.06107},
+                shift = {0.125684, -0.060011},
                 filenames = {
                     "__sosciencity-graphics__/graphics/entity/natural-sciences-faculty/natural-sciences-faculty.png"
                 }
             },
             shadowmap = {
-                width = 970,
+                width = 1026,
                 height = 474,
-                shift = {2.437799, 1.25143},
+                shift = {2.891309, 1.252489},
                 filenames = {
                     "__sosciencity-graphics__/graphics/entity/natural-sciences-faculty/natural-sciences-faculty-shadowmap.png"
                 }
             },
             lightmap = {
-                width = 666,
-                height = 626,
-                shift = {-0.780951, 0.12643},
+                width = 700,
+                height = 730,
+                shift = {-0.514941, 0.971239},
                 filenames = {
                     "__sosciencity-graphics__/graphics/entity/natural-sciences-faculty/natural-sciences-faculty-lightmap.png"
                 }
             },
             glow = {
-                width = 616,
-                height = 294,
-                shift = {-0.609076, -1.107945},
+                width = 618,
+                height = 296,
+                shift = {-0.639941, -1.106886},
                 filenames = {
                     "__sosciencity-graphics__/graphics/entity/natural-sciences-faculty/natural-sciences-faculty-glow.png"
                 }
@@ -663,11 +663,11 @@ return {
                 }
             },
             lightmap = {
-                width = 262,
-                height = 172,
-                shift = {-0.890326, -0.607945},
-                line_length = 31,
-                lines_per_file = 4,
+                width = 440,
+                height = 298,
+                shift = {-1.499701, 0.37643},
+                line_length = 18,
+                lines_per_file = 7,
                 filenames = {
                     "__sosciencity-graphics__/graphics/entity/natural-sciences-faculty/natural-sciences-faculty-thermal-lightmap.png"
                 }
