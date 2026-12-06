@@ -1,4 +1,15 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.3.0
+Date: 2026.12.06
+  Info:
+    - Graphics for Sosciencity 0.3.0.
+
+  Graphics:
+    - Added the smokehouse, tree tapper, apiary and natural sciences faculty sprites.
+    - Re-rendered the huwanities faculty bigger for its new 12x12 size.
+    - Added icons for the new foods and many technologies.
+
+---------------------------------------------------------------------------------------------------
 Version: 0.2.3
 Date: 2026.11.17
   Info:
