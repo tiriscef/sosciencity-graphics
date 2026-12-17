@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.4.0
+Date: 2026.12.17
+  Info:
+    - Graphics for Sosciencity 0.4.0.
+
+  Graphics:
+    - Added treatment icons for the disease catalogue and an icon for the City View shortcut.
+
+---------------------------------------------------------------------------------------------------
 Version: 0.3.0
 Date: 2026.12.06
   Info:
